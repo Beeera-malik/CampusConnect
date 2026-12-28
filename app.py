@@ -1,6 +1,6 @@
 from pathlib import Path
 from datetime import date, time
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
@@ -24,4 +24,9 @@ def health():
 
 @app.post("/api/validate-event")
 def validate_event(event: EventInput):
+    if event.date < date.today():
+        raise HTTPException(
+            status_code=400,
+            detail="This date has already passed. Please select today or a future date."
+        )
     return {"valid": True, "message": "Event details passed server-side validation."}

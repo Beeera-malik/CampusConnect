@@ -1,9 +1,9 @@
 # CampusConnect — Vercel-ready starter
 
 ## Included
-- Responsive dashboard for desktop, tablet and mobile.
+- Responsive dashboard for desktop, tablet and mobile, using a forest-green, cream and muted-gold colour palette.
 - Event create, edit, search and delete.
-- Input checks, duplicate-event prevention and registration-capacity checks.
+- Input checks, duplicate-event prevention, registration-capacity checks, and past-date blocking with a clear error message.
 - Student registration with duplicate roll-number/email checks per event.
 - Organizer-assisted attendance with unique check-in codes.
 - Printable participation certificates (Print → Save as PDF).
